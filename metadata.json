@@ -1,0 +1,9 @@
+
+{
+  "name": "ASI:ONE Event Orchestrator Pro",
+  "description": "Enterprise-grade agent-driven meetup orchestration with human-in-the-loop controls and Gemini AI insights.",
+  "version": "1.0.0",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
